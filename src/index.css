@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-rail-dark: #2b2b2b;
+  --color-rail-light: #f5f5f5;
+  --color-gd-teal: #00a4a6;
+  --color-gd-teal-dark: #007a7c;
+  --color-gd-teal-light: #e6f7f7;
+  --color-alert-banner: #d4f0f1;
+  --color-venture-yellow: #f5b800;
+  --color-venture-purple: #7b2cbf;
+  --color-venture-orange: #e85d04;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
